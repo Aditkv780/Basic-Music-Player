@@ -1,0 +1,69 @@
+body {
+  font-family: sans-serif;
+  background: #222;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.player {
+  background: #333;
+  padding: 2em;
+  border-radius: 16px;
+  width: 350px;
+  box-shadow: 0 4px 14px #1118;
+}
+.song-info {
+  font-size: 1.2em;
+  margin-bottom: 1em;
+  text-align: center;
+}
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+  margin: 1em 0;
+}
+.controls button {
+  font-size: 1.5em;
+  background: #eee2;
+  border: none;
+  padding: 10px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #fff;
+}
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  margin-bottom: 1em;
+}
+#progress {
+  flex: 1;
+}
+.volume-container {
+  margin-bottom: 1em;
+}
+.playlist {
+  max-height: 100px;
+  overflow-y: auto;
+  background: #222b;
+  border-radius: 10px;
+  padding: 0.5em;
+}
+#playlist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+#playlist li {
+  padding: 0.3em 0.5em;
+  cursor: pointer;
+}
+#playlist li.active {
+  background: #457afb;
+  border-radius: 6px;
+  color: #fff;
+}
